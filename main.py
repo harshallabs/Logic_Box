@@ -14,6 +14,11 @@ while True:
 
     if choice == 1:
         rows = int(input("Enter the number of rows for the pattern: "))
+
+        print("Pattern:")
+        for i in range(1,rows+1):
+            print("*"*i)
+
     elif choice == 2:
         start = int(input("\nEnter the start of the range: "))
         end = int(input("Enter the end of the range: "))
