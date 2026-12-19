@@ -1,10 +1,10 @@
-print("\nWelcome to the Pattern Generator and Number Analyzer!\n" )
+print("\nWelcome to the Pattern Generator and Number Analyzer!" )
 
 menu = '''
 Select an option:
-1. Generate a Pattern
-2. Analyze a Range of numbers
-3. Exit
+            1. Generate a Pattern
+            2. Analyze a Range of numbers
+            3. Exit
 '''
 
 while True:
@@ -12,11 +12,22 @@ while True:
 
     choice = int(input("Enter your choice: "))
 
-    if choice ==1:
+    if choice == 1:
         rows = int(input("Enter the number of rows for the pattern: "))
     elif choice == 2:
-        start = int(input("Enter the start of the range: "))
+        start = int(input("\nEnter the start of the range: "))
         end = int(input("Enter the end of the range: "))
+        print("")
+
+        for i in range(start,end+1): 
+            if i%2:
+              print(f"The number  {i} is even")
+            else:
+             print(f"The number  {i} is odd")
+
+        total = sum(range(start,end+1))
+
+        print(f"\nSum of all numbers from {start} to {end} is: {total}")
 
     elif choice == 3:
         print("\nExiting the program. Goodbye!")
